@@ -1,0 +1,8 @@
+/bertimbau/checkpoints
+
+/.envrc
+
+/teste/checkpoints/*/optuna
+
+/teste/output_ssa/*/model.*
+/teste/output_ssa/*/*.pth
